@@ -6,16 +6,16 @@ trader wishes he could send back to himself moments before opening a
 40x leveraged long at $54,200. Deterministic, standard library only.
 
 The line works because it names the exact trade (40x long, $54,200),
-calls the "conviction" what it really is (a donation), and gives the
-one action that saves the account: close it before the exchange's
-liquidation email closes it for you.
+calls the "conviction" what it really is (a donation), and closes the
+metaphor: the exchange's liquidation email will thank you for it. One
+action saves the account — close the position first.
 """
 
 import os
 
 LINE = (
-    "Past me, that 40x long at $54,200 is not conviction, it's a "
-    "donation \u2014 close it before the liquidation email does it for you."
+    "Past me, that 40x long at $54,200 isn't conviction, it's a "
+    "donation \u2014 close it before the liquidation email thanks you for it."
 )
 
 

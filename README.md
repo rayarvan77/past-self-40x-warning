@@ -7,11 +7,11 @@
 One line to my past self, moments before that trade: the 40x long at
 $54,200 that felt like conviction and was really a donation. The
 warning names the exact trade, tells the truth about it in one breath,
-and gives the single action that saves the account — close it before
-the liquidation email does it for you.
+and closes the donation metaphor — the liquidation email will thank you
+for it — while giving the single action that saves the account.
 
-> Past me, that 40x long at $54,200 is not conviction, it's a donation
-> — close it before the liquidation email does it for you.
+> Past me, that 40x long at $54,200 isn't conviction, it's a donation
+> — close it before the liquidation email thanks you for it.
 
 ## Run it
 
